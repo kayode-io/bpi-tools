@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <label for="owner">Owner</label>
+        <input  name="owner" type="text"><br>
+        <label for="department">Department</label>
+        <select name="departments">
+            <option value="admin/ho">Admin/Head Office</option>
+            <option value="bgl">BGL</option>
+            <option value="hes">HES</option>
+            <option value="pc">Personal Care</option>
+            <option value="pharma">Pharma</option>
+            <option value="logistics">Logistics</option>
+            <option value="quality">Quality</option>
+            <option value="supply_chain">Supply Chain</option>
+            <option value="business_dev">Business Development</option>
+            <option value="cx">Customer Experience</option>
+            <option value="fg">Food & Grocery</option>
+            <option value="warehouse">Warehouse</option>
+            <option value="regulartory">Regulartory</option>
+            <option value="kcp">Professional Care</option>
+            <option value="accounts">Accounts</option>
+            <option value="purchasing">Purchasing</option>
+            <option value="credit">Credit</option>
+            <option value="hr">HR</option>
+        </select>
+        <label for="task">Task</label>
+        <input name="task" type="text">
+        <label for="status"></label>
+        <!-- <select name="status">
+            <option value="pending">Pending</option>
+            <option value="in_progress">In progress</option>
+            <option value="completed">Completed</option>
+        </select> -->
+        <button type="submit">Add</button>
+    </form>
+
+    <table id="task_list">
+        <tr id="headings">
+            <td>Assigned To</td>
+            <td>Department</td>
+            <td>Task</td>
+            <td>Status</td>
+            <td>Date Completed</td>
+            <td>ID</td>
+        </tr>
+    </table>
+</body>
+</html>
+
+
+
